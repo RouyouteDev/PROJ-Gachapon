@@ -11,18 +11,18 @@ function selectBtn(elt){
                 let res = []
                 for (let modelRarityitem of Object.keys(collectionList[event.target.dataset.collection])){
                     res.push(collectionList[event.target.dataset.collection][modelRarityitem]["rarity"])
-                    let tempo = modelRarity()
-                    let isTrue = false
-                    while (isTrue === false){
-                        if (res.includes(tempo)){
-                            isTrue = true
-                        }
-                        else{
-                            tempo = modelRarity()
-                        }
-                    }
-                    console.log(tempo)
                 };
+                let tempo = modelRarity() 
+                let isTrue = false
+                while (isTrue === false){
+                    if (res.includes(tempo)){ 
+                        isTrue = true 
+                    } 
+                    else{ 
+                        tempo = modelRarity() 
+                    } 
+                }
+                console.log(tempo)
             };
         };
     });
