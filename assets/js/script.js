@@ -7,23 +7,29 @@ function selectBtn(elt){
     elt.addEventListener("click", (event) => {
         for (let country of Object.keys(collectionList)){
             if (country === event.target.dataset.collection){
-                // console.log(collectionList[event.target.dataset.collection])
                 let res = []
                 for (let modelRarityitem of Object.keys(collectionList[event.target.dataset.collection])){
                     res.push(collectionList[event.target.dataset.collection][modelRarityitem]["rarity"])
                 };
-                let tempo = modelRarity() 
+                let rarity = modelRarity() 
                 let isTrue = false
                 while (isTrue === false){
-                    if (res.includes(tempo)){ 
+                    if (res.includes(rarity)){ 
                         isTrue = true 
                     } 
                     else{ 
-                        tempo = modelRarity() 
+                        rarity = modelRarity() 
                     } 
                 }
-                console.log(tempo)
-            };
+                let listBoosterAvailable = []
+                for (let modelRarityitem of Object.keys(collectionList[event.target.dataset.collection])){
+                    if (collectionList[event.target.dataset.collection][modelRarityitem]["rarity"] === rarity){
+                        listBoosterAvailable.push(collectionList[event.target.dataset.collection][modelRarityitem])
+                    }
+                }
+                console.log(listBoosterAvailable)
+                break
+            };            
         };
     });
 };
