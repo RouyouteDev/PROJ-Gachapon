@@ -1,7 +1,7 @@
 import {collectedCard} from "./collectedCard.js";
 import { collectionList } from "./dico.js";
 const btns = document.querySelectorAll(".gacha-button");
-const res = document.querySelector(".result");
+const resp = document.querySelector(".result");
 
 function selectBtn(elt){
     elt.addEventListener("click", (event) => {
@@ -27,8 +27,16 @@ function selectBtn(elt){
                         listBoosterAvailable.push(collectionList[event.target.dataset.collection][modelRarityitem])
                     }
                 }
-                console.log(listBoosterAvailable)
-                break
+                let rarityItem = []
+                let item = listBoosterAvailable[Math.floor(Math.random() * listBoosterAvailable.length)]
+                for (let modelsRarity of Object.keys(item["models"])){
+                    if (!rarityItem.includes(modelsRarity)){
+                        rarityItem.push(modelsRarity)
+                    }
+                }
+                rarityItem = rarityItem[Math.floor(Math.random() * rarityItem.length)]
+                let car = item["models"][rarityItem][Math.floor(Math.random() * item["models"][rarityItem].length)]
+                resp.innerHTML = `INFOS CARTE:<br>- Voiture: ${car}.<br>- Pays voiture: ${country}.<br>- Rareté Voiture: ${rarityItem}<br><br>INFOS BOOSTER CARTE:<br>- Nom Booster: ${item["booster"]}<br>- Rareté Booster:${item["rarity"]}`
             };            
         };
     });
