@@ -291,7 +291,7 @@ export const collectionList = {
         }}
     },
 
-    "corée du Sud": {
+    "corée du sud": {
         "Hyundai": { booster: "Booster-Hyundai", rarity: "veryCommon", models: {
             veryCommon: ["i10", "i20", "i30", "Tucson", "Kona"],
             common: ["Santa Fe", "Ioniq 5", "Bayon"]

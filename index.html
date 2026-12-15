@@ -4,18 +4,33 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CarDex</title>
+    <link rel="stylesheet" href="./assets/css/style.css">
     <script type="module" src="./assets/js/script.js"></script>
 </head>
 <body>
     <header>
-        <img src="">
+        <img src="./assets/imgs/logo.png" alt="Logo CarDex" class="logo">
         <h1>CarDex - Bon retour parmis nous !</h1>
-        <p class="points">0</p>
+        <ul class="points-container">
+            <li id="points">0</li>
+            <li class="addfunds">+</li>
+        </ul>
     </header>
 
     <main>
         <section>
             <button class="gacha-button" data-collection="france">Collection France !</button>
+            <button class="gacha-button" data-collection="allemagne">Collection Allemagne !</button>
+            <button class="gacha-button" data-collection="italie">Collection Italie !</button>
+            <button class="gacha-button" data-collection="royaume-uni">Collection Royaume-Uni !</button>
+            <button class="gacha-button" data-collection="suède">Collection Suède !</button>
+            <button class="gacha-button" data-collection="espagne">Collection Espagne !</button>
+            <button class="gacha-button" data-collection="tchéquie">Collection Tchéquie !</button>
+            <button class="gacha-button" data-collection="états-unis">Collection état-Unis !</button>
+            <button class="gacha-button" data-collection="japon">Collection Japon !</button>
+            <button class="gacha-button" data-collection="corée du sud">Collection Corée du Sud !</button>
+            <button class="gacha-button" data-collection="chine">Collection Chine !</button>
+            <button class="gacha-button" data-collection="inde">Collection Inde !</button>
         </section>
         <section>
             <p class="result"></p>

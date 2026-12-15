@@ -1,4 +1,3 @@
-import {collectedCard} from "./collectedCard.js";
 import { collectionList } from "./dico.js";
 const btns = document.querySelectorAll(".gacha-button");
 const resp = document.querySelector(".result");
